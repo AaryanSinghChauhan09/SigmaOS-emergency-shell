@@ -1,6 +1,6 @@
 ---
 name: sigmaos-emergency-shell-maintenance
-description: Maintain SigmaOS-emergency-shell (system): No GitHub description is set; component scope remains unclassified.
+description: "Maintain SigmaOS-emergency-shell (system): No GitHub description is set; component scope remains unclassified."
 ---
 
 # SigmaOS-emergency-shell Maintenance & Parity Skill
