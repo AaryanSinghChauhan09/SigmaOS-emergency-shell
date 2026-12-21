@@ -7,7 +7,7 @@ description = "Emergency shell environment manager model"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-emergency-shell"]
 depends_on = []
 
 [maturity]
