@@ -1,10 +1,10 @@
 # SigmaOS-emergency-shell
 
-No GitHub description is set; component scope remains unclassified
+Emergency shell environment manager model
 
 ## Overview
 
-`SigmaOS-emergency-shell` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-emergency-shell` — Emergency shell environment manager model. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

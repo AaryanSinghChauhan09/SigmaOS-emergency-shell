@@ -1,6 +1,6 @@
 # SigmaOS-emergency-shell Component Wiki
 
-No GitHub description is set; component scope remains unclassified
+Emergency shell environment manager model
 
 ## Component contract
 
