@@ -4,7 +4,7 @@ Emergency shell environment manager model
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-emergency-shell`
 - **Maturity:** Implemented
 - **Language:** rust
 
