@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Emergency shell environment manager model.
+- **Description:** Emergency shell environment manager model
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-emergency-shell` · Version `0.1.0` · Kind `shell` · Category `Shell`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
