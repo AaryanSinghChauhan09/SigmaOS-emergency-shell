@@ -34,6 +34,6 @@ Hardware and runtime integration — see `COMPONENT.toml`.
 
 ## See Also
 
-- [SigmaOS-rescue](https://github.com/AaryanSinghChauhan09/SigmaOS-rescue)
+- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO)
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) —
   recovery images
